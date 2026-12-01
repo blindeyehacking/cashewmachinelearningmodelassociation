@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cajueiro e Clima em Moçambique · Produtividade 1961–2024</title>
+<meta name="description" content="Explore 64 anos de dados (1961–2024) sobre clima e produtividade da castanha de caju em Moçambique: variáveis, cenários e comparação com anos passados.">
+<meta name="keywords" content="caju, castanha de caju, clima, Moçambique, produtividade, El Niño, IOD, precipitação, temperatura, cashew, climate, Mozambique">
+<meta name="author" content="Universidade Eduardo Mondlane, Faculdade de Ciências">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cajueiro e Clima em Moçambique">
+<meta property="og:title" content="Cajueiro e Clima em Moçambique · Produtividade 1961–2024">
+<meta property="og:description" content="Explore 64 anos de dados (1961–2024) sobre clima e produtividade da castanha de caju em Moçambique: variáveis, cenários e comparação com anos passados.">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Cajueiro e clima em Moçambique / Cashew and climate in Mozambique","description":"Productividade da castanha de caju (FAOSTAT) e variáveis climáticas (ERA5, ERA5-Land, Niño 3.4, DMI) para Moçambique, 1961–2024. / Cashew nut productivity and climate variables for Mozambique, 1961–2024.","inLanguage":["pt","en"],"temporalCoverage":"1961/2024","spatialCoverage":{"@type":"Place","name":"Moçambique / Mozambique"},"keywords":["caju","cashew","clima","climate","El Niño","IOD","Moçambique","Mozambique"],"creator":{"@type":"Organization","name":"Universidade Eduardo Mondlane"}}
+</script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f7f8f5;--card:#fff;--tx:#1d2420;--mu:#5f6b63;--bd:#dfe5df;--g:#2e6b3a;--gd:#1f4a28;--gl:#e9f3ea;--w:#fff6dc;--wb:#e0a526;--wt:#5b4a12;--br:#9a6b3f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141a16;--card:#1c241f;--tx:#e8ede9;--mu:#9fada3;--bd:#2c382f;--g:#6fbf80;--gd:#a6dfb3;--gl:#223228;--w:#33290f;--wt:#f0dca0;--br:#d1a577}}
+html{scroll-behavior:smooth;height:auto;scroll-padding-top:60px}*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--tx)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--bd);display:flex;gap:.25rem;padding:.5rem 1rem;overflow-x:auto;align-items:center}
+nav a{color:var(--mu);text-decoration:none;padding:.35rem .8rem;border-radius:99px;white-space:nowrap;font-size:.92rem}nav a:hover{background:var(--gl);color:var(--gd)}
+.lg{display:flex;flex:none;margin-right:.6rem}
+.lg button{font:inherit;font-size:.85rem;font-weight:700;border:1px solid var(--bd);background:var(--card);color:var(--mu);padding:.25rem .7rem;cursor:pointer}
+.lg button:first-child{border-radius:99px 0 0 99px}.lg button:last-child{border-radius:0 99px 99px 0;border-left:0}
+.lg button.on{background:var(--g);color:var(--card);border-color:var(--g)}
+header{background:linear-gradient(135deg,#1f4a28,#2e6b3a 60%,#3f8a52);color:#fff;padding:3.5rem 1.25rem 2.5rem}
+.w{max-width:1100px;margin:0 auto}h1{font-size:clamp(2rem,5vw,3rem);margin:.2rem 0 .8rem;max-width:18ch;line-height:1.15}
+h2{color:var(--gd);font-size:1.6rem;margin:0 0 .4rem}h3{margin:0 0 .3rem;font-size:1.02rem}
+.k{text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;opacity:.8;margin:0}.lead{max-width:60ch;font-size:1.1rem;opacity:.95}
+main{max-width:1100px;margin:0 auto;padding:1.5rem 1rem}
+section{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:1.5rem;margin-bottom:1.25rem}
+.mu{color:var(--mu);font-size:.93rem;margin:0 0 1rem}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.c{border:1px solid var(--bd);border-radius:12px;padding:1rem;background:var(--bg)}.c p{margin:0;font-size:.93rem}
+.aviso{background:var(--w);color:var(--wt);border-left:4px solid var(--wb);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1rem;font-size:.93rem}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.8rem;margin-bottom:1rem}
+label{display:flex;flex-direction:column;font-size:.85rem;font-weight:600;color:var(--gd);gap:.25rem}
+input,select{font:inherit;padding:.5rem .6rem;border:1px solid var(--bd);border-radius:9px;background:var(--card);color:var(--tx)}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;margin:1rem 0}
+.r{background:var(--gl);border-radius:12px;padding:1rem}.r b{display:block;font-size:1.7rem;color:var(--gd);line-height:1.2}.r span{font-size:.85rem;color:var(--mu)}
+.box{position:relative;height:340px;margin:1rem 0}.sc{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{padding:.5rem .6rem;border-bottom:1px solid var(--bd);text-align:left}th{background:var(--gl);color:var(--gd)}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;padding:.1rem .6rem;border-radius:99px;font-size:.78rem;font-weight:600;background:var(--gl);color:var(--gd)}.tag.b{background:var(--w);color:var(--wt)}
+.news{display:grid;gap:1rem}.news article{border-left:4px solid var(--g);padding:.1rem 0 .1rem .9rem}.news time{font-size:.8rem;color:var(--mu)}.news h3{margin:.1rem 0 0}.news p{margin:.2rem 0 0;font-size:.93rem}
+footer{padding:2rem 1rem;text-align:center;color:var(--mu);font-size:.85rem}
+</style></head><body>
+<nav><span class="lg" role="group" aria-label="Language / Língua"><button id="lpt" type="button">PT</button><button id="len" type="button">EN</button></span>
+<a href="#inicio" data-i="nInicio"></a><a href="#serie" data-i="nSerie"></a><a href="#variaveis" data-i="nVar"></a><a href="#cenario" data-i="nCen"></a><a href="#historico" data-i="nHist"></a><a href="#modelos" data-i="nMod"></a><a href="#noticias" data-i="nNot"></a></nav>
+<header id="inicio"><div class="w"><p class="k" data-i="hk"></p><h1 data-i="h1"></h1>
+<p class="lead" data-i="lead"></p></div></header>
+<main>
+<section><h2 data-i="s1t"></h2><div class="g3">
+<div class="c"><h3 data-i="c1t"></h3><p data-i="c1p"></p></div>
+<div class="c"><h3 data-i="c2t"></h3><p data-i="c2p"></p></div>
+<div class="c"><h3 data-i="c3t"></h3><p data-i="c3p"></p></div>
+<div class="c"><h3 data-i="c4t"></h3><p data-i="c4p"></p></div>
+<div class="c"><h3 data-i="c5t"></h3><p data-i="c5p"></p></div></div></section>
+
+<section id="serie"><h2 data-i="sT0"></h2>
+<p class="mu" data-i="sM"></p>
+<div class="f"><label><span data-i="sLv"></span><select id="sv"></select></label>
+<label><span data-i="sLa"></span><select id="sa"></select></label>
+<label><span data-i="sLb"></span><select id="sb"></select></label></div>
+<div class="box" style="height:380px"><canvas id="cT" role="img" data-al="alT"></canvas></div>
+<p class="mu" data-i="sHint"></p></section>
+
+<section id="variaveis"><h2 data-i="vT"></h2>
+<p class="mu" data-i="vM"></p>
+<div class="box" style="height:560px"><canvas id="cA" role="img" data-al="alA"></canvas></div>
+<h3 data-i="vH3"></h3>
+<div class="f"><label><span data-i="vL"></span><select id="vv"></select></label></div>
+<div class="box"><canvas id="cS" role="img" data-al="alS"></canvas></div><p id="vt" class="mu"></p></section>
+
+<section id="cenario"><h2 data-i="cT0"></h2>
+<p class="mu" data-i="cM"></p>
+<div class="f" id="inp"></div><div id="aw"></div>
+<h3 data-i="cPt"></h3><div class="res" id="resM"></div>
+<div class="box" style="height:300px"><canvas id="cP" role="img" data-al="alP"></canvas></div>
+<p class="mu" data-i="pMet"></p>
+<h3 style="margin-top:1.2rem" data-i="cAn"></h3><div class="res" id="res"></div>
+<h3 data-i="cBt"></h3><div class="box" style="height:260px"><canvas id="cB" role="img" data-al="alB"></canvas></div>
+<div class="sc"><table id="tan"></table></div>
+<p class="mu" style="margin-top:.8rem" data-i="cMet"></p></section>
+
+<section id="historico"><h2 data-i="hT"></h2>
+<div class="f"><label><span data-i="hL"></span><select id="ys"></select></label></div>
+<div id="hy"></div><div class="sc"><table id="th"></table></div></section>
+
+<section id="modelos"><h2 data-i="mT"></h2>
+<p class="mu" data-i="mMet"></p>
+<h3 data-i="mCh"></h3>
+<div class="box" style="height:380px"><canvas id="cM" role="img" data-al="alM"></canvas></div>
+<p class="mu" data-i="mBand"></p>
+<div class="sc" id="mSc"></div>
+<p class="mu" style="margin-top:.6rem" id="mOutN"></p>
+<h3 style="margin-top:1rem" data-i="mSkT"></h3>
+<div class="sc" id="mSk"></div>
+<p class="mu" style="margin-top:.6rem" data-i="mSkNote"></p></section>
+
+<section id="noticias"><h2 data-i="nT"></h2><div class="news" id="news"></div></section>
+</main><footer data-i="foot"></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+const D={"anos":[1961,1962,1963,1964,1965,1966,1967,1968,1969,1970,1971,1972,1973,1974,1975,1976,1977,1978,1979,1980,1981,1982,1983,1984,1985,1986,1987,1988,1989,1990,1991,1992,1993,1994,1995,1996,1997,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024],"y":[594.4,600.0,647.8,678.3,647.6,626.3,561.1,619.7,616.8,634.5,631.3,625.0,666.7,627.6,626.7,610.0,610.0,554.5,550.0,546.9,546.9,554.5,565.1,563.9,572.1,576.9,573.8,600.0,590.9,563.1,576.6,637.8,531.9,511.1,607.7,886.8,722.1,795.4,838.9,839.0,828.6,772.0,850.9,716.5,869.5,837.6,826.6,833.3,831.2,877.8,805.7,809.1,873.7,788.5,819.8,839.1,845.3,846.6,849.2,852.4,851.5,842.9,843.7,844.5],"tr":[619.8,622.6,625.2,627.0,627.8,627.8,627.6,627.6,627.5,627.1,625.9,623.6,619.9,614.6,607.7,599.8,591.3,582.8,575.1,568.8,564.1,561.0,559.6,559.5,560.7,563.1,566.7,571.6,578.2,587.0,598.5,613.3,631.5,653.5,678.9,705.5,730.8,753.8,773.5,789.5,801.9,811.1,818.2,823.5,827.9,831.1,833.2,834.5,835.1,835.2,834.8,834.5,834.5,834.8,835.7,837.1,838.9,840.7,842.4,844.0,845.2,846.3,847.2,848.1],"dev":[-4.1,-3.63,3.62,8.19,3.16,-0.25,-10.6,-1.26,-1.71,1.18,0.86,0.23,7.55,2.12,3.12,1.7,3.16,-4.85,-4.36,-3.84,-3.04,-1.16,0.99,0.78,2.03,2.45,1.26,4.96,2.19,-4.07,-3.67,3.99,-15.77,-21.79,-10.48,25.7,-1.18,5.52,8.45,6.27,3.33,-4.82,4.0,-12.99,5.03,0.79,-0.79,-0.15,-0.47,5.1,-3.49,-3.05,4.7,-5.54,-1.9,0.23,0.76,0.7,0.8,1.0,0.74,-0.4,-0.41,-0.43],"area":[180000.0,180000.0,230000.0,230000.0,210000.0,190000.0,180000.0,300000.0,250000.0,290000.0,320000.0,320000.0,360000.0,340000.0,300000.0,200000.0,150000.0,110000.0,120000.0,130000.0,130000.0,110000.0,63000.0,36000.0,43700.0,52000.0,61000.0,75000.0,85000.0,40000.0,54000.0,85000.0,45000.0,45000.0,55000.0,75000.0,60000.0,65000.0,70000.0,69000.0,70000.0,65000.0,75000.0,60000.0,120000.0,75000.0,90000.0,102000.0,77000.0,110000.0,140000.0,80000.0,95000.0,80000.0,99100.0,124160.0,164541.0,153547.0,164861.0,167760.0,168397.0,171820.0,186681.0,168452.0],"prod":[107000.0,108000.0,149000.0,156000.0,136000.0,119000.0,101000.0,185900.0,154200.0,184000.0,202000.0,200000.0,240000.0,213400.0,188000.0,122000.0,91500.0,61000.0,66000.0,71100.0,71100.0,61000.0,35600.0,20300.0,25000.0,30000.0,35000.0,45000.0,50225.0,22524.0,31134.0,54217.0,23935.0,23000.0,33423.0,66510.0,43325.0,51700.0,58720.0,57894.0,58000.0,50177.0,63818.0,42988.0,104337.0,62821.0,74395.0,85000.0,64000.0,96558.0,112796.0,64731.0,83000.0,63080.0,81240.0,104179.0,139088.0,130000.0,140000.0,143000.0,143398.0,144823.0,157496.0,142250.0],"t":[23.030000686645508,23.020000457763672,22.8700008392334,22.8799991607666,22.479999542236328,22.68000030517578,22.989999771118164,22.809999465942383,22.850000381469727,23.100000381469727,23.170000076293945,22.799999237060547,22.989999771118164,22.809999465942383,22.540000915527344,22.670000076293945,22.780000686645508,23.15999984741211,22.889999389648438,22.950000762939453,22.899999618530273,22.68000030517578,23.15999984741211,23.40999984741211,23.010000228881836,22.829999923706055,23.09000015258789,23.530000686645508,23.09000015258789,23.149999618530273,23.420000076293945,23.399999618530273,23.510000228881836,23.360000610351562,23.1200008392334,23.3799991607666,23.18000030517578,23.350000381469727,23.40999984741211,23.190000534057617,22.979999542236328,23.459999084472656,23.479999542236328,23.31999969482422,23.399999618530273,23.790000915527344,23.469999313354492,23.309999465942383,23.329999923706055,23.459999084472656,23.6299991607666,23.43000030517578,23.440000534057617,23.43000030517578,23.450000762939453,24.15999984741211,23.75,23.530000686645508,23.75,23.959999084472656,23.729999542236328,23.540000915527344,23.600000381469727,24.18000030517578],"p":[736.0,963.0,992.0,852.0,794.0,588.0,800.0,816.0,892.0,833.0,953.0,983.0,844.0,1070.0,960.0,999.0,975.0,1184.0,1005.0,878.0,1043.0,890.0,884.0,918.0,1028.0,1061.0,909.0,897.0,1014.0,943.0,878.0,681.0,931.0,799.0,779.0,969.0,992.0,1060.0,1002.0,1031.0,1168.0,832.0,959.0,838.0,852.0,901.0,954.0,980.0,907.0,874.0,900.0,899.0,951.0,961.0,909.0,769.0,974.0,930.0,1004.0,994.0,1011.0,857.0,668.0,527.0],"r":[7269.0,7096.0,7247.0,7327.0,7256.0,7409.0,7282.0,7148.0,7295.0,7313.0,7319.0,7261.0,7307.0,7071.0,7145.0,7196.0,7202.0,7112.0,7157.0,7258.0,7108.0,7157.0,7174.0,7188.0,7117.0,7096.0,7238.0,7269.0,7106.0,7188.0,7228.0,7422.0,7273.0,7283.0,7336.0,7229.0,7207.0,7087.0,7176.0,7222.0,6981.0,7306.0,7233.0,7321.0,7290.0,7309.0,7257.0,7246.0,7328.0,7269.0,7249.0,7344.0,7272.0,7239.0,7263.0,7453.0,7219.0,7182.0,7198.0,7235.0,7164.0,7236.0,7109.0,7298.0],"sm":[0.1437000036239624,0.15620000660419464,0.148499995470047,0.14630000293254852,0.13830000162124634,0.13590000569820404,0.14429999887943268,0.14569999277591705,0.14380000531673431,0.14010000228881836,0.14249999821186066,0.14959999918937683,0.14550000429153442,0.1543000042438507,0.15839999914169312,0.1501999944448471,0.1542000025510788,0.15600000321865082,0.1535000056028366,0.14669999480247498,0.1542000025510788,0.14560000598430634,0.14390000700950623,0.14399999380111694,0.15479999780654907,0.15530000627040863,0.14740000665187836,0.14180000126361847,0.14659999310970306,0.15049999952316284,0.14329999685287476,0.13410000503063202,0.14219999313354492,0.1404999941587448,0.1347000002861023,0.1451999992132187,0.14880000054836273,0.15309999883174896,0.1476999968290329,0.15080000460147858,0.16359999775886536,0.14169999957084656,0.14319999516010284,0.14380000531673431,0.14419999718666077,0.14059999585151672,0.14630000293254852,0.14579999446868896,0.1404000073671341,0.14180000126361847,0.1462000012397766,0.14219999313354492,0.1429000049829483,0.1429000049829483,0.1404000073671341,0.1331000030040741,0.14579999446868896,0.14669999480247498,0.14560000598430634,0.14219999313354492,0.14339999854564667,0.1379999965429306,0.1535000056028366,0.13779999315738678],"oni":[-0.34,-0.56,-0.67,0.37,-1.04,0.83,-0.37,-0.69,0.23,0.24,-1.06,-0.98,1.04,-1.59,-0.93,-1.48,0.11,0.2,-0.44,0.07,-0.2,-0.31,1.28,-0.27,-0.78,-0.67,0.47,0.93,-1.47,-0.39,0.18,0.96,0.28,0.24,0.61,-0.57,-0.41,1.66,-0.92,-1.31,-0.71,-0.2,0.77,0.14,0.49,-0.28,0.32,-1.04,-0.6,0.77,-1.07,-0.75,-0.07,-0.32,0.34,1.86,-0.22,-0.37,0.39,0.42,-0.71,-0.73,-0.8,1.29],"dmi":[NaN,-0.44,-0.59,-0.42,-1.07,-0.62,-0.57,-0.55,-0.59,-0.33,-0.67,-0.77,0.12,-0.43,-0.81,-0.9,-0.66,-0.32,-0.64,-0.51,-0.37,-0.57,-0.08,-0.13,-0.6,-0.47,-0.21,0.22,-0.2,-0.16,-0.17,-0.18,-0.41,-0.27,-0.18,-0.17,-0.61,0.27,-0.11,-0.24,-0.14,-0.15,0.18,-0.04,-0.08,-0.18,0.1,-0.11,0.02,0.18,-0.15,0.12,0.21,0.01,0.14,0.59,0.02,0.18,0.36,0.55,0.09,0.01,-0.19,0.78],"enso":["0","-","-","0","-","+","0","-","0","0","-","-","+","-","-","-","0","0","0","0","0","0","+","0","-","-","0","+","-","0","0","+","0","0","+","-","0","+","-","-","-","0","+","0","0","0","0","-","-","+","-","-","0","0","0","+","0","0","0","0","-","-","-","+"],"iod":["0","-","-","-","-","-","-","-","-","0","-","-","0","-","-","-","-","0","-","-","0","-","0","0","-","-","0","0","0","0","0","0","-","0","0","0","-","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","+","0","0","0","+","0","0","0","+"],"assoc":[["tp_fru",0.191,0.131,64],["t2m_gen",-0.186,0.141,64],["tp_veg",0.178,0.161,64],["t2m_que",-0.173,0.171,64],["ssrd_flo",0.156,0.219,64],["tp_gen",0.145,0.253,64],["tp_que",0.124,0.327,64],["dmi_sepnov",0.119,0.353,63],["ssrd_fru",-0.109,0.39,64],["dmi_floracao",0.106,0.409,63],["tp_flo",-0.09,0.477,64],["soil_fru",0.077,0.545,64],["t2m_veg",0.069,0.586,64],["soil_gen",0.047,0.712,64],["ssrd_gen",-0.044,0.73,64],["t2m_fru",-0.044,0.73,64],["oni_chuvosa",-0.028,0.824,64],["oni_floracao",0.022,0.866,64],["t2m_flo",0.018,0.89,64],["soil_flo",-0.005,0.968,64]]};
+
+// ---------- Textos PT / EN ----------
+const I18N={
+pt:{
+title:"Cajueiro e Clima em Moçambique · Produtividade 1961–2024",
+desc:"Explore 64 anos de dados (1961–2024) sobre clima e produtividade da castanha de caju em Moçambique: variáveis, cenários e comparação com anos passados.",
+nInicio:"Início",nSerie:"Série temporal",nVar:"Variáveis e impacto",nCen:"Cenário e projeção",nHist:"Comparar com a história",nNot:"Notícias",
+hk:"Licenciatura em Meteorologia · UEM",h1:"Cajueiro e clima em Moçambique",
+lead:"Veja como a temperatura, a chuva, a radiação, a humidade do solo, o El Niño e o IOD se relacionaram com a produtividade da castanha de caju nos últimos 64 anos e compare qualquer cenário com os anos do passado.",
+s1t:"O que este site mostra",
+c1t:"1. Série temporal",c1p:"A produtividade e a sua tendência desde 1961, com qualquer variável climática sobreposta e período à escolha.",
+c2t:"2. Variáveis e impacto",c2p:"Quais variáveis climáticas, em que fase do ciclo, e quanto se associaram à produtividade (1961–2024).",
+c3t:"3. Cenário e projeção",c3p:"Introduza temperatura, chuva, radiação, humidade do solo, El Niño e IOD. O site mostra os anos mais parecidos e a projeção de cinco modelos, em % face à tendência.",
+c4t:"4. Comparar com a história",c4p:"Escolha um ano (por exemplo 2023) e veja o seu clima, o seu rendimento e os anos que mais se lhe assemelham.",
+sT0:"Série temporal interativa",sM:"Produtividade (kg/ha) e a sua tendência. Sobreponha uma variável climática no eixo da direita e restrinja o período. A marca tracejada em 1996 assinala o salto na série.",
+sLv:"Variável sobreposta",sLa:"De",sLb:"Até",sNone:"Nenhuma",sHint:"Clique num ano do gráfico para o abrir em «Comparar com a história».",
+sY:"Produtividade (kg/ha)",sTr:"Tendência",sBrk:"1996",
+vT:"Variáveis e impacto na produtividade",vM:"Correlação de Spearman (ρ) entre cada variável e o desvio anual da produtividade face à tendência. Cada barra é uma variável numa fase do ciclo. As linhas tracejadas marcam ±0,34, o menor valor detetável com 64 anos de dados.",
+vH3:"Cada variável contra a produtividade",vL:"Variável (média ou soma da safra)",
+vLow:"Abaixo do limite detetável (0,34): sem associação distinguível do acaso.",vHigh:"Acima do limite detetável, mas deve ser lido com cautela.",
+vTxt:"entre {v} da safra e o desvio da produtividade.",
+yDev:"Produtividade face à tendência (%)",
+cT0:"Cenário climático e projeção",cM:"Valores da safra completa (abril a março), médias nacionais. Os valores iniciais são a mediana histórica. O cenário é avaliado de duas formas: pelos anos históricos mais parecidos e por cinco modelos de aprendizagem automática.",cPt:"Projeção pelos modelos",cAn:"Estimativa pelos anos mais parecidos",pr1:"Projeção central",pr1s:"Mediana dos 5 modelos. Intervalo:",pr2:"Produtividade projetada",pr3:"Produção projetada",pDs:"Variação projetada (%)",pMet:"Cada modelo foi treinado com o desvio da produtividade face à tendência e é aplicado à tendência de 2024. Para os modelos, o estado de El Niño/La Niña e do IOD é convertido no valor médio do índice (ONI/DMI) dos anos históricos nessa fase; o estado neutro vale 0. A faixa sombreada marca ±1 desvio-padrão da variação histórica entre anos.",alP:"Gráfico de barras com a variação de produtividade projetada por cada modelo para o cenário introduzido",
+lEn:"El Niño / La Niña",lAr:"Área colhida (ha)",
+cBt:"Os 5 anos mais parecidos",aDev:"Desvio de produtividade (%)",aMed:"Mediana",
+cMet:"Método: procuram-se os 5 anos com clima mais parecido (variáveis padronizadas; o El Niño e o IOD diferentes pesam na distância). A estimativa é a mediana do desvio de produtividade desses anos, aplicada à tendência de 2024.",
+fora:"Fora do intervalo histórico:",foraTxt:"Estes valores nunca foram observados em 64 safras, por isso os anos mais parecidos são apenas os mais próximos e a estimativa é extrapolação. Use com muita cautela.",hist:"histórico",ate:"a",
+r1:"Produtividade face à tendência",r1s:"Intervalo dos 5 anos:",r2:"Produtividade de referência",r2s:"Tendência de 2024:",r3:"Produção associada",r3u:"mil t",r3s:"ha × produtividade",r4:"Fiabilidade",r4v:"Baixa",r4s:"Variação típica entre anos: ±",
+tAno:"Ano",tDist:"Distância",tTemp:"Temp. °C",tChuva:"Chuva mm",tRad:"Rad. MJ/m²",tSolo:"Solo",tEnso:"ENSO",tIod:"IOD",tProd:"Produtividade",
+hT:"Comparar com a história",hL:"Ano da safra",hProd:"Produtividade em",hProdS:"face à tendência · produção",hMil:"mil t",hEst:"Estimado pelos 5 anos mais parecidos",hReal:"Real:",hDif:"Diferença:",pp:"p.p.",
+hV:"Variável",hVal:"Valor em",hMed:"Média 1961–2024",hAn:"Anomalia",hOni:"El Niño (ONI)",hDmi:"IOD (DMI set–nov)",hSim:"Anos mais parecidos com",
+nMod:"Modelos",c5t:"5. Modelos e projeções",c5p:"Cenários para 2025–2030 (Normal, El Niño, La Niña, +1,5 °C e +2,0 °C) com cinco modelos de aprendizagem automática, numa versão simplificada.",
+mT:"Modelos e projeções 2025–2030",
+mMet:"Método: o alvo é o desvio anual da produtividade face à tendência. Treino em 1962–2011 (50 anos) e teste em 2012–2024 (13 anos), por ordem cronológica. Ridge e LASSO usam validação cruzada interna; Random Forest (profundidade 4) e XGBoost (profundidade 2) têm hiperparâmetros fixos; o MLP é escolhido por validação cruzada temporal. Para os cenários, os modelos foram reajustados com os 63 anos com todas as variáveis. «Normal» usa a mediana histórica de temperatura, chuva, radiação e humidade do solo, com ONI e DMI iguais a zero. «El Niño» e «La Niña» usam a média dos anos históricos nessa fase. «+1,5 °C» e «+2,0 °C» somam esse aquecimento à temperatura mediana histórica (não à época pré-industrial), com o resto normal. Cada cenário é mantido constante em 2025–2030 e aplicado à tendência de 2024 (848 kg/ha), por isso o resultado é o mesmo em todos os anos do horizonte.",
+mCh:"Variação da produtividade face à tendência, por cenário e modelo",mBand:"Faixa sombreada: ±1 desvio-padrão da variação histórica entre anos (±{s} %). Clique num modelo da legenda para o esconder.",
+mSkT:"Desempenho no período de teste (2012–2024)",mMd:"Modelo",mR2:"R² (teste)",mRm:"RMSE (p.p.)",mBase:"Sem modelo (média do treino)",
+mSkNote:"Nenhum modelo supera de forma útil a referência «sem modelo»: o R² é próximo de zero ou negativo. Por isso, as diferenças entre cenários não devem ser lidas como efeito do clima. São pequenas face à variação natural entre anos.",
+mCS:"Cenário",mCV:"Variação (entre modelos)",mCY:"Produtividade (kg/ha)",
+mOut:"fora do intervalo histórico (máx. {m} °C): os modelos de árvores não extrapolam e os lineares extrapolam sem validação.",
+scN:"Normal",scE:"El Niño",scL:"La Niña",sc15:"+1,5 °C",sc20:"+2,0 °C",
+alM:"Gráfico de barras agrupadas com a variação de produtividade prevista por cada modelo em cinco cenários climáticos",
+nT:"Notícias e atualizações",
+foot:"Projeto de investigação · Universidade Eduardo Mondlane · Fontes: FAOSTAT, ERA5/ERA5-Land, Niño 3.4, DMI",
+alT:"Gráfico de linhas da produtividade da castanha de caju e da sua tendência, com variável climática opcional",alA:"Gráfico de barras das correlações de Spearman entre variáveis climáticas e produtividade",alS:"Gráfico de dispersão da variável escolhida contra o desvio de produtividade",alB:"Gráfico de barras com o desvio de produtividade dos 5 anos mais parecidos com o cenário"
+},
+en:{
+title:"Cashew and Climate in Mozambique · Productivity 1961–2024",
+desc:"Explore 64 years (1961–2024) of climate and cashew nut productivity data for Mozambique: variables, scenarios and comparisons with past years.",
+nInicio:"Home",nSerie:"Time series",nVar:"Variables & impact",nCen:"Scenario and projection",nHist:"Compare with history",nNot:"News",
+hk:"BSc in Meteorology · UEM",h1:"Cashew and climate in Mozambique",
+lead:"See how temperature, rainfall, radiation, soil moisture, El Niño and the IOD were related to cashew nut productivity over the last 64 years, and compare any scenario with past years.",
+s1t:"What this site shows",
+c1t:"1. Time series",c1p:"Productivity and its trend since 1961, with any climate variable overlaid and a period of your choice.",
+c2t:"2. Variables and impact",c2p:"Which climate variables, in which phase of the cycle, and how strongly they were associated with productivity (1961–2024).",
+c3t:"3. Scenario and projection",c3p:"Enter temperature, rainfall, radiation, soil moisture, El Niño and IOD. The site shows the most similar years and the projection of five models, in % relative to trend.",
+c4t:"4. Compare with history",c4p:"Pick a year (for example 2023) and see its climate, its yield and the years that most resemble it.",
+sT0:"Interactive time series",sM:"Productivity (kg/ha) and its trend. Overlay a climate variable on the right-hand axis and narrow the period. The dashed marker at 1996 flags the jump in the series.",
+sLv:"Overlaid variable",sLa:"From",sLb:"To",sNone:"None",sHint:"Click a year on the chart to open it in “Compare with history”.",
+sY:"Productivity (kg/ha)",sTr:"Trend",sBrk:"1996",
+vT:"Variables and impact on productivity",vM:"Spearman correlation (ρ) between each variable and the annual deviation of productivity from trend. Each bar is one variable in one phase of the cycle. Dashed lines mark ±0.34, the smallest value detectable with 64 years of data.",
+vH3:"Each variable against productivity",vL:"Variable (season mean or total)",
+vLow:"Below the detectable limit (0.34): no association distinguishable from chance.",vHigh:"Above the detectable limit, but should be read with caution.",
+vTxt:"between season {v} and the productivity deviation.",
+yDev:"Productivity relative to trend (%)",
+cT0:"Climate scenario and projection",cM:"Full-season values (April to March), national means. Starting values are the historical median. The scenario is assessed in two ways: through the most similar historical years and through five machine-learning models.",cPt:"Projection by the models",cAn:"Estimate from the most similar years",pr1:"Central projection",pr1s:"Median of the 5 models. Range:",pr2:"Projected productivity",pr3:"Projected production",pDs:"Projected change (%)",pMet:"Each model was trained on the deviation of productivity from trend and is applied to the 2024 trend. For the models, the El Niño/La Niña and IOD states are converted into the mean index value (ONI/DMI) of the historical years in that phase; the neutral state is 0. The shaded band marks ±1 standard deviation of the historical year-to-year variation.",alP:"Bar chart with the productivity change projected by each model for the scenario entered",
+lEn:"El Niño / La Niña",lAr:"Harvested area (ha)",
+cBt:"The 5 most similar years",aDev:"Productivity deviation (%)",aMed:"Median",
+cMet:"Method: the 5 years with the most similar climate are found (standardised variables; a different El Niño or IOD state adds to the distance). The estimate is the median productivity deviation of those years, applied to the 2024 trend.",
+fora:"Outside the historical range:",foraTxt:"These values have never been observed in 64 seasons, so the most similar years are merely the closest ones and the estimate is an extrapolation. Use with great caution.",hist:"historical",ate:"to",
+r1:"Productivity relative to trend",r1s:"Range of the 5 years:",r2:"Reference productivity",r2s:"2024 trend:",r3:"Associated production",r3u:"thousand t",r3s:"ha × productivity",r4:"Reliability",r4v:"Low",r4s:"Typical year-to-year variation: ±",
+tAno:"Year",tDist:"Distance",tTemp:"Temp. °C",tChuva:"Rain mm",tRad:"Rad. MJ/m²",tSolo:"Soil",tEnso:"ENSO",tIod:"IOD",tProd:"Productivity",
+hT:"Compare with history",hL:"Season year",hProd:"Productivity in",hProdS:"vs trend · production",hMil:"thousand t",hEst:"Estimated from the 5 most similar years",hReal:"Actual:",hDif:"Difference:",pp:"p.p.",
+hV:"Variable",hVal:"Value in",hMed:"Mean 1961–2024",hAn:"Anomaly",hOni:"El Niño (ONI)",hDmi:"IOD (DMI Sep–Nov)",hSim:"Years most similar to",
+nMod:"Models",c5t:"5. Models and projections",c5p:"Scenarios for 2025–2030 (Normal, El Niño, La Niña, +1.5 °C and +2.0 °C) with five machine-learning models, in a simplified version.",
+mT:"Models and projections 2025–2030",
+mMet:"Method: the target is the annual deviation of productivity from trend. Training on 1962–2011 (50 years) and testing on 2012–2024 (13 years), in chronological order. Ridge and LASSO use internal cross-validation; Random Forest (depth 4) and XGBoost (depth 2) have fixed hyperparameters; the MLP is chosen by time-series cross-validation. For the scenarios, the models were refitted on the 63 years with all variables. “Normal” uses the historical median of temperature, rainfall, radiation and soil moisture, with ONI and DMI set to zero. “El Niño” and “La Niña” use the mean of the historical years in that phase. “+1.5 °C” and “+2.0 °C” add that warming to the historical median temperature (not to the pre-industrial baseline), with everything else normal. Each scenario is held constant over 2025–2030 and applied to the 2024 trend (848 kg/ha), so the result is the same for every year of the horizon.",
+mCh:"Productivity change relative to trend, by scenario and model",mBand:"Shaded band: ±1 standard deviation of the historical year-to-year variation (±{s} %). Click a model in the legend to hide it.",
+mSkT:"Performance in the test period (2012–2024)",mMd:"Model",mR2:"R² (test)",mRm:"RMSE (p.p.)",mBase:"No model (training mean)",
+mSkNote:"No model usefully beats the “no model” reference: R² is close to zero or negative. The differences between scenarios should therefore not be read as a climate effect. They are small compared with natural year-to-year variation.",
+mCS:"Scenario",mCV:"Change (across models)",mCY:"Productivity (kg/ha)",
+mOut:"outside the historical range (max. {m} °C): tree models cannot extrapolate and linear models extrapolate without validation.",
+scN:"Normal",scE:"El Niño",scL:"La Niña",sc15:"+1.5 °C",sc20:"+2.0 °C",
+alM:"Grouped bar chart with the productivity change predicted by each model in five climate scenarios",
+nT:"News and updates",
+foot:"Research project · Eduardo Mondlane University · Sources: FAOSTAT, ERA5/ERA5-Land, Niño 3.4, DMI",
+alT:"Line chart of cashew nut productivity and its trend, with an optional climate variable",alA:"Bar chart of Spearman correlations between climate variables and productivity",alS:"Scatter plot of the chosen variable against the productivity deviation",alB:"Bar chart with the productivity deviation of the 5 years most similar to the scenario"
+}};
+// Para acrescentar uma notícia, junte um objeto no início desta lista (d = data AAAA-MM-DD).
+const NEWS=[
+{d:"2026-11-21",pt:["Cenário climático com projeção","O cenário introduzido passa a ser projetado por cinco modelos, além dos anos históricos mais parecidos."],en:["Climate scenario with projection","The scenario you enter is now projected by five models, in addition to the most similar historical years."]},
+{d:"2026-11-20",pt:["Modelos e projeções 2025–2030","Nova secção com cinco modelos (Ridge, LASSO, Random Forest, XGBoost e MLP) e cinco cenários, numa versão simplificada."],en:["Models and projections 2025–2030","New section with five models (Ridge, LASSO, Random Forest, XGBoost and MLP) and five scenarios, in a simplified version."]},
+{d:"2026-11-20",pt:["Série temporal interativa","Nova secção com a produtividade e a sua tendência, sobreposição de variáveis climáticas, período à escolha e ligação direta à comparação com a história."],en:["Interactive time series","New section with productivity and its trend, climate variable overlay, selectable period and a direct link to the comparison with history."]},
+{d:"2026-11-20",pt:["Site disponível em português e inglês","Use o seletor PT | EN no topo para mudar de língua. A escolha fica guardada no navegador."],en:["Site now available in Portuguese and English","Use the PT | EN switch at the top to change language. Your choice is saved in the browser."]}
+];
+
+let L="pt";try{const s=localStorage.getItem("lang");if(s==="pt"||s==="en")L=s}catch(e){}
+const $=s=>document.querySelector(s),N=D.anos.length,I=()=>L==="pt"?0:1;
+const T=k=>I18N[L][k];
+const loc=()=>L==="pt"?"pt-PT":"en-GB";
+const f=(v,d=1)=>v==null||isNaN(v)?"—":Number(v).toLocaleString(loc(),{minimumFractionDigits:d,maximumFractionDigits:d});
+const sg=(v,d=1)=>(v>0?"+":"")+f(v,d);
+const V={t:[["Temperatura","Temperature"],"°C",1],p:[["Precipitação","Rainfall"],"mm",0],r:[["Radiação","Radiation"],"MJ m⁻²",0],sm:[["Humidade do solo","Soil moisture"],"m³ m⁻³",3],oni:[["El Niño (ONI)","El Niño (ONI)"],"",2],dmi:[["IOD (DMI)","IOD (DMI)"],"",2]};
+const vname=k=>V[k][0][I()];
+const VN={tp:["Precipitação","Rainfall"],t2m:["Temperatura","Temperature"],ssrd:["Radiação","Radiation"],soil:["Humidade do solo","Soil moisture"],oni:["El Niño","El Niño"],dmi:["IOD","IOD"]};
+const PN={veg:["vegetativo","vegetative"],gen:["generativo","generative"],flo:["floração","flowering"],fru:["frutificação","fruiting"],que:["queda do fruto","fruit drop"],chuvosa:["nov–mar","Nov–Mar"],sepnov:["set–nov","Sep–Nov"],floracao:["jun–ago","Jun–Aug"]};
+const lab=k=>{const[a,b]=k.split("_");return VN[a][I()]+" · "+PN[b][I()]};
+const ENM={"+":["El Niño","El Niño"],"0":["Neutro","Neutral"],"-":["La Niña","La Niña"]},IOM={"+":["IOD+","IOD+"],"0":["Neutro","Neutral"],"-":["IOD−","IOD−"]};
+const en=k=>ENM[k][I()],io=k=>IOM[k][I()];
+const mean=a=>a.reduce((s,x)=>s+x,0)/a.length,sd=a=>{const m=mean(a);return Math.sqrt(mean(a.map(x=>(x-m)**2)))};
+const med=a=>{const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+const rk=a=>{const o=a.map((v,i)=>[v,i]).sort((x,y)=>x[0]-y[0]),r=[];o.forEach((x,j)=>r[x[1]]=j);return r};
+const rho=(a,b)=>{const i=a.map((v,k)=>v!=null&&!isNaN(v)&&b[k]!=null?k:-1).filter(k=>k>=0),x=rk(i.map(k=>a[k])),y=rk(i.map(k=>b[k])),mx=mean(x),my=mean(y);
+ let s=0,u=0,w=0;x.forEach((v,k)=>{s+=(v-mx)*(y[k]-my);u+=(v-mx)**2;w+=(y[k]-my)**2});return s/Math.sqrt(u*w)};
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const lim={id:"lim",afterDraw(c){const{ctx,chartArea:a,scales:{x}}=c;ctx.save();ctx.setLineDash([5,4]);ctx.strokeStyle="#c0392b";[-.34,.34].forEach(v=>{const p=x.getPixelForValue(v);ctx.beginPath();ctx.moveTo(p,a.top);ctx.lineTo(p,a.bottom);ctx.stroke()});ctx.restore()}};
+const brk={id:"brk",afterDraw(c){const i=c.data.labels.indexOf(1996);if(i<0)return;const p=c.scales.x.getPixelForValue(i),a=c.chartArea,ctx=c.ctx;ctx.save();ctx.setLineDash([2,3]);ctx.strokeStyle=css("--br");ctx.fillStyle=css("--br");ctx.beginPath();ctx.moveTo(p,a.top);ctx.lineTo(p,a.bottom);ctx.stroke();ctx.setLineDash([]);ctx.font="11px system-ui";ctx.fillText(T("sBrk"),p+4,a.top+12);ctx.restore()}};
+Chart.defaults.color=css("--mu");Chart.defaults.borderColor=css("--bd");
+
+function fillSel(el,opts,none){const v=el.value;el.innerHTML=opts.map(([k,t])=>`<option value="${k}">${t}</option>`).join("");if(v&&[...el.options].some(o=>o.value===v))el.value=v;else if(none!==undefined)el.value=none}
+
+// 1. associações
+let ca;function renderAssoc(){if(ca)ca.destroy();
+ ca=new Chart($("#cA"),{type:"bar",plugins:[lim],data:{labels:D.assoc.map(a=>lab(a[0])),datasets:[{data:D.assoc.map(a=>a[1]),backgroundColor:css("--g"),borderRadius:4}]},
+ options:{indexAxis:"y",maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>"ρ = "+f(c.raw,2)+" · p = "+f(D.assoc[c.dataIndex][2],3)}}},scales:{x:{min:-.5,max:.5,title:{display:true,text:"ρ Spearman"}},y:{ticks:{font:{size:11}}}}}})}
+let sc;function scat(){const k=$("#vv").value,x=D[k],y=D.dev,pts=x.map((v,i)=>({x:v,y:y[i],a:D.anos[i]})).filter(p=>p.x!=null&&!isNaN(p.x));
+ const r=rho(x,y);$("#vt").innerHTML=`ρ = <b>${f(r,2)}</b> ${T("vTxt").replace("{v}",vname(k).toLowerCase())} ${Math.abs(r)<.34?T("vLow"):T("vHigh")}`;
+ if(sc)sc.destroy();sc=new Chart($("#cS"),{type:"scatter",data:{datasets:[{data:pts,backgroundColor:css("--g"),pointRadius:4}]},options:{maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw.a+": "+f(c.raw.x,V[k][2])+" "+V[k][1]+", "+sg(c.raw.y)+" %"}}},scales:{x:{title:{display:true,text:vname(k)+" ("+V[k][1]+")"}},y:{title:{display:true,text:T("yDev")}}}}})}
+$("#vv").onchange=scat;
+
+// 2. série temporal interativa
+let ct;function serie(){const k=$("#sv").value,a=+$("#sa").value,b=+$("#sb").value,lo=Math.min(a,b),hi=Math.max(a,b);
+ const idx=D.anos.map((_,i)=>i).filter(i=>D.anos[i]>=lo&&D.anos[i]<=hi),yrs=idx.map(i=>D.anos[i]),over=k!=="none";
+ const ds=[{label:T("sY"),data:idx.map(i=>D.y[i]),borderColor:css("--g"),backgroundColor:css("--g"),tension:.2,pointRadius:3,pointHoverRadius:6,yAxisID:"y"},
+ {label:T("sTr"),data:idx.map(i=>D.tr[i]),borderColor:css("--mu"),borderDash:[6,4],pointRadius:0,yAxisID:"y"}];
+ if(over)ds.push({label:vname(k)+(V[k][1]?" ("+V[k][1]+")":""),data:idx.map(i=>{const v=D[k][i];return v==null||isNaN(v)?null:v}),borderColor:css("--br"),backgroundColor:css("--br"),pointRadius:0,borderWidth:1.5,yAxisID:"y1"});
+ if(ct)ct.destroy();
+ ct=new Chart($("#cT"),{type:"line",plugins:[brk],data:{labels:yrs,datasets:ds},options:{maintainAspectRatio:false,interaction:{mode:"index",intersect:false},
+ onClick:(e,els)=>{if(!els.length)return;const yr=yrs[els[0].index];$("#ys").value=yr;his();$("#historico").scrollIntoView()},
+ plugins:{tooltip:{callbacks:{label:c=>c.dataset.label+": "+f(c.raw,c.dataset.yAxisID==="y"?0:V[k][2])}}},
+ scales:{y:{title:{display:true,text:"kg/ha"}},y1:{display:over,position:"right",grid:{drawOnChartArea:false},title:{display:over,text:over?vname(k)+(V[k][1]?" ("+V[k][1]+")":""):""}}}}})}
+$("#sv").onchange=$("#sa").onchange=$("#sb").onchange=serie;
+
+// 3. cenário
+const CK=["t","p","r","sm"],S={};CK.forEach(k=>S[k]=[mean(D[k]),sd(D[k])]);
+const LAST=N-1,TR=D.tr[LAST],AR=D.area[LAST];
+function analogos(q,ex){return D.anos.map((a,i)=>{if(a===ex)return null;let d=0;CK.forEach(k=>d+=((q[k]-D[k][i])/S[k][1])**2);if(q.enso!==D.enso[i])d+=1;if(q.iod!==D.iod[i])d+=1;return{a,i,d:Math.sqrt(d)}}).filter(Boolean).sort((x,y)=>x.d-y.d).slice(0,5)}
+const trow=(l)=>`<table><thead><tr><th>${T("tAno")}</th><th>${T("tDist")}</th><th>${T("tTemp")}</th><th>${T("tChuva")}</th><th>${T("tRad")}</th><th>${T("tSolo")}</th><th>${T("tEnso")}</th><th>${T("tIod")}</th><th>${T("tProd")}</th></tr></thead><tbody>${l.map(o=>{const i=o.i;return`<tr><td>${o.a}</td><td class="n">${f(o.d,2)}</td><td class="n">${f(D.t[i],1)}</td><td class="n">${f(D.p[i],0)}</td><td class="n">${f(D.r[i],0)}</td><td class="n">${f(D.sm[i],3)}</td><td>${en(D.enso[i])}</td><td>${io(D.iod[i])}</td><td class="n">${sg(D.dev[i])} % (${f(D.y[i],0)} kg/ha)</td></tr>`}).join("")}</tbody></table>`;
+$("#inp").innerHTML=CK.map(k=>`<label><span data-v="${k}"></span><input id="i${k}" type="number" step="${k=="sm"?.001:k=="t"?.1:1}" value="${med(D[k])}"></label>`).join("")+
+`<label><span data-i="lEn"></span><select id="ie"></select></label><label><span data-i="lIo"></span><select id="ii"></select></label><label><span data-i="lAr"></span><input id="ia" type="number" step="1000" value="${AR}"></label>`;
+I18N.pt.lIo=I18N.en.lIo="IOD";
+let cb;function anaChart(an,m){if(cb)cb.destroy();
+ cb=new Chart($("#cB"),{data:{labels:an.map(o=>o.a),datasets:[{type:"bar",label:T("aDev"),data:an.map(o=>D.dev[o.i]),backgroundColor:css("--g"),borderRadius:4},{type:"line",label:T("aMed"),data:an.map(()=>m),borderColor:css("--wb"),borderDash:[6,4],pointRadius:0}]},options:{maintainAspectRatio:false,scales:{y:{title:{display:true,text:T("yDev")}}}}})}
+function cen(){const q={enso:$("#ie").value,iod:$("#ii").value},fora=[];CK.forEach(k=>{q[k]=+$("#i"+k).value;if(q[k]<Math.min(...D[k])||q[k]>Math.max(...D[k]))fora.push(vname(k)+` (${T("hist")}: ${f(Math.min(...D[k]),V[k][2])} ${T("ate")} ${f(Math.max(...D[k]),V[k][2])})`)});
+ const an=analogos(q),dv=an.map(o=>D.dev[o.i]),m=med(dv),lo=Math.min(...dv),hi=Math.max(...dv),y=TR*(1+m/100),ar=+$("#ia").value||AR;
+ $("#aw").innerHTML=fora.length?`<p class="aviso"><b>${T("fora")}</b> ${fora.join("; ")}. ${T("foraTxt")}</p>`:"";
+ $("#res").innerHTML=`<div class="r"><span>${T("r1")}</span><b>${sg(m)} %</b><span>${T("r1s")} ${sg(lo)} ${T("ate")} ${sg(hi)} %</span></div><div class="r"><span>${T("r2")}</span><b>${f(y,0)} kg/ha</b><span>${T("r2s")} ${f(TR,0)} kg/ha</span></div><div class="r"><span>${T("r3")}</span><b>${f(y*ar/1e6,0)} ${T("r3u")}</b><span>${f(ar,0)} ${T("r3s")}</span></div><div class="r"><span>${T("r4")}</span><b><span class="tag b" style="font-size:1rem">${T("r4v")}</span></b><span>${T("r4s")}${f(sd(D.dev),1)} %</span></div>`;
+ $("#tan").innerHTML=trow(an);anaChart(an,m);
+ const pm=proj([q.t,q.p,q.r,q.sm,MD.oni[q.enso],MD.dmi[q.iod]]),mm=med(pm),py=TR*(1+mm/100);
+ $("#resM").innerHTML=`<div class="r"><span>${T("pr1")}</span><b>${sg(mm)} %</b><span>${T("pr1s")} ${sg(Math.min(...pm))} ${T("ate")} ${sg(Math.max(...pm))} %</span></div><div class="r"><span>${T("pr2")}</span><b>${f(py,0)} kg/ha</b><span>${T("r2s")} ${f(TR,0)} kg/ha</span></div><div class="r"><span>${T("pr3")}</span><b>${f(py*ar/1e6,0)} ${T("r3u")}</b><span>${f(ar,0)} ${T("r3s")}</span></div>`;
+ projChart(pm)}
+let cp;function projChart(pm){if(cp)cp.destroy();cp=new Chart($("#cP"),{type:"bar",plugins:[band],data:{labels:M.models.map(m=>m[0]),datasets:[{label:T("pDs"),data:pm,backgroundColor:MC,borderRadius:4}]},options:{maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>sg(c.raw,2)+" % → "+f(TR*(1+c.raw/100),0)+" kg/ha"}}},scales:{y:{suggestedMin:-8,suggestedMax:8,title:{display:true,text:T("yDev")}}}}})}
+$("#inp").oninput=$("#inp").onchange=cen;
+
+// 4. história
+$("#ys").innerHTML=D.anos.slice().reverse().map(a=>`<option>${a}</option>`).join("");
+function his(){const a=+$("#ys").value,i=D.anos.indexOf(a),q={enso:D.enso[i],iod:D.iod[i]};CK.forEach(k=>q[k]=D[k][i]);const an=analogos(q,a),m=med(an.map(o=>D.dev[o.i]));
+ const rows=CK.map(k=>`<tr><td>${vname(k)}</td><td class="n">${f(D[k][i],V[k][2])} ${V[k][1]}</td><td class="n">${f(mean(D[k]),V[k][2])}</td><td class="n">${sg((D[k][i]-S[k][0])/S[k][1],1)} σ</td></tr>`).join("")+
+ `<tr><td>${T("hOni")}</td><td class="n">${f(D.oni[i],2)}</td><td class="n">—</td><td>${en(D.enso[i])}</td></tr><tr><td>${T("hDmi")}</td><td class="n">${f(D.dmi[i],2)}</td><td class="n">—</td><td>${io(D.iod[i])}</td></tr>`;
+ $("#hy").innerHTML=`<div class="res"><div class="r"><span>${T("hProd")} ${a}</span><b>${f(D.y[i],0)} kg/ha</b><span>${sg(D.dev[i])} % ${T("hProdS")} ${f(D.prod[i]/1000,0)} ${T("hMil")}</span></div><div class="r"><span>${T("hEst")}</span><b>${sg(m)} %</b><span>${T("hReal")} ${sg(D.dev[i])} %. ${T("hDif")} ${sg(D.dev[i]-m)} ${T("pp")}</span></div></div><div class="sc"><table><thead><tr><th>${T("hV")}</th><th>${T("hVal")} ${a}</th><th>${T("hMed")}</th><th>${T("hAn")}</th></tr></thead><tbody>${rows}</tbody></table></div><h3 style="margin-top:1rem">${T("hSim")} ${a}</h3>`;
+ $("#th").innerHTML=trow(an)}
+$("#ys").onchange=his;
+
+// 5. modelos e projeções (resultados calculados fora do site com os dados anuais acima)
+// modelos treinados com os dados anuais acima (Ridge, LASSO, Random Forest, XGBoost, MLP), exportados para JavaScript
+const MD={"Ridge":{"mu":[23.241111119588215,916.015873015873,7230.253968253968,0.1458190478502758,-0.13476190476190475,-0.20492063492063492],"sd":[0.36953040078026506,116.39648880095237,88.43039918560797,0.006109240241116304,0.7733905092633307,0.36601185259615127],"w":[-0.08618716262993689,0.29151388893232527,-0.12441490294525104,0.1983472651914503,-0.04935736705750904,0.25168170293872083],"b":0.008888888888889246},"LASSO":{"mu":[23.241111119588215,916.015873015873,7230.253968253968,0.1458190478502758,-0.13476190476190475,-0.20492063492063492],"sd":[0.36953040078026506,116.39648880095237,88.43039918560797,0.006109240241116304,0.7733905092633307,0.36601185259615127],"w":[0.0,0.0,0.0,0.0,0.0,0.0],"b":0.008888888888888714},"RF":[[[5,-0.255,1,6,-0.6859],[2,7264.5,2,5,-5.2935],[4,-0.61500001,3,4,-0.8927],[-2,-2.0,-1,-1,2.0757],[-2,-2.0,-1,-1,-3.49],[-2,-2.0,-1,-1,-13.545],[1,956.5,7,10,1.9635],[4,0.405,8,9,0.4985],[-2,-2.0,-1,-1,-1.5194],[-2,-2.0,-1,-1,3.727],[-2,-2.0,-1,-1,4.6843]],[[4,0.355,1,12,0.3876],[4,-0.565,2,7,-1.1164],[4,-0.72999999,3,6,2.4256],[0,23.13000011,4,5,0.27],[-2,-2.0,-1,-1,1.872],[-2,-2.0,-1,-1,-1.065],[-2,-2.0,-1,-1,7.168],[4,0.125,8,11,-3.0707],[2,7195.0,9,10,-2.1965],[-2,-2.0,
