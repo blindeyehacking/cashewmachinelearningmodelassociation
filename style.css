@@ -1,0 +1,50 @@
+/* ---------- Marca ---------- */
+.marca { gap: .6rem; }
+.marca-sub { font-weight: 400; opacity: .75; }
+
+/* ---------- Ícones dos factos ---------- */
+.fato-icone {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 42px; height: 42px; border-radius: 12px;
+  background: var(--verde-claro); color: var(--verde);
+  margin-bottom: .75rem;
+}
+
+/* ---------- Como ler ---------- */
+.como-ler {
+  background: var(--castanho-claro);
+  border-color: #ead9c4;
+}
+.como-ler h2 { color: var(--castanho); }
+.passos {
+  margin: 0; padding-left: 1.25rem;
+  display: grid; gap: .5rem;
+  color: #3b3328; font-size: .95rem;
+}
+
+/* ---------- Glossário das associações ---------- */
+.glossario {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: .75rem; margin: .5rem 0 0;
+}
+.glossario div {
+  background: var(--fundo); border: 1px solid var(--borda);
+  border-radius: 10px; padding: .7rem .9rem;
+}
+.glossario dt { font-weight: 700; color: var(--verde-escuro); font-size: .9rem; }
+.glossario dd { margin: .15rem 0 0; color: var(--cinza); font-size: .88rem; }
+
+/* ---------- Fontes ---------- */
+.fontes {
+  margin: 0; padding-left: 1.25rem;
+  display: grid; gap: .45rem; font-size: .95rem; color: #33403a;
+}
+
+/* ---------- Voltar ao topo ---------- */
+.voltar-topo {
+  display: inline-block; margin-top: 1rem;
+  color: #fff; text-decoration: none; font-weight: 600;
+  border: 1px solid rgba(255,255,255,.4); border-radius: 999px;
+  padding: .4rem 1rem;
+}
+.voltar-topo:hover { background: rgba(255,255,255,.12); }
